@@ -1,33 +1,33 @@
 {
   "period_start": "2025-11-03",
-  "period_end": "2026-12-04 17:30",
+  "period_end": "2026-12-04 18:30",
   "symbols": [
     "USD_JPY",
     "EUR_JPY",
     "EUR_USD"
   ],
   "total_trades": 294,
-  "win_rate_pct": 54.4,
+  "win_rate_pct": 54.8,
   "profit_factor": 2.12,
-  "total_pips": 6024.1,
-  "gross_win_pips": 11419.3,
-  "gross_loss_pips": 5395.2,
+  "total_pips": 6037.9,
+  "gross_win_pips": 11432.1,
+  "gross_loss_pips": 5394.2,
   "personal": {
     "initial_capital": 5000000,
-    "final_capital": 117835723,
-    "return_pct": 2256.71,
+    "final_capital": 118601322,
+    "return_pct": 2272.03,
     "max_dd_yen": 75808616,
     "max_dd_pct": 44.9,
     "risk_pct": 0.04
   },
   "corporate": {
     "initial_capital": 10000000,
-    "final_capital": 235671445,
-    "return_pct": 2256.71,
+    "final_capital": 237202644,
+    "return_pct": 2272.03,
     "max_dd_yen": 151617231,
     "max_dd_pct": 44.9,
     "risk_pct": 0.04
   },
   "realistic": true,
-  "updated_at": "2026-12-04 17:30:10"
+  "updated_at": "2026-12-04 18:30:08"
 }
